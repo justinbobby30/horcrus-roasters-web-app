@@ -1,1 +1,84 @@
 /* You can add global styles to this file, and also import other style files */
+@import "beercss/dist/cdn/beer.min.css";
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+:root {
+  --oat: #f7f3ec;
+  --forest: #3D4C44;
+  background-color: var(--oat);
+}
+
+body {
+  font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #2f2a26;
+  background-color: var(--oat);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: var(--forest);
+}
+
+app-navigation-bar {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--oat);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+
+  nav {
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 16px;
+  }
+
+  button {
+    background-color: var(--forest);
+  }
+}
+
+app-company-logo {
+  display: block;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .logo {
+    height: 38px;
+    width: auto;
+  }
+
+  .site-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.80rem;   /* adjust to taste */
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+    color: var(--forest);
+    margin: 0;
+  }
+}
+
+app-navigation-options {
+  display: flex;
+  align-items: space-evenly;
+  gap: 8px;
+
+  menu {
+    min-width: 8rem;     /* guarantees a comfortable width */
+    white-space: nowrap;
+    background-color: var(--oat);
+
+    li {
+      padding: 0.5rem 1rem;
+      color: var(--forest);
+      font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+    }
+  }
+}

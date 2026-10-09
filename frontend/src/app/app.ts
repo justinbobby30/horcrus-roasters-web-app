@@ -1,8 +1,8 @@
-import { Component, signal } from '@angular/core';
-import { HomePage } from './home-page/home-page';
+import { Component } from '@angular/core';
+import { AppShell } from './app-shell/app-shell';
 
 @Component({
-  imports: [HomePage],
+  imports: [AppShell],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
