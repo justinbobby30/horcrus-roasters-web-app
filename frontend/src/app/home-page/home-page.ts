@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { HeroCard } from '../hero-card/hero-card';
 
 @Component({
-  imports: [],
+  imports: [HeroCard],
   selector: 'app-home-page',
   styleUrl: './home-page.scss',
   templateUrl: './home-page.html',
