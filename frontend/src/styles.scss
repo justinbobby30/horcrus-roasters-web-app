@@ -5,6 +5,7 @@
 :root {
   --oat: #f7f3ec;
   --forest: #3D4C44;
+  --midgray: #6E716D;
   background-color: var(--oat);
 }
 
@@ -81,4 +82,38 @@ app-navigation-options {
       font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
     }
   }
+}
+
+app-hero-card {
+  width: 100vw;
+  height: 500px;
+  padding: 8px;
+  color: var(--oat);
+
+  div {
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    background-color: var(--forest);
+    border-radius: 20px;
+    height: 100%;
+    padding: 16px;
+  }
+
+  button {
+    background-color: var(--oat);
+    color: var(--forest);
+  }
+
+  .eyebrow {
+    font-size: 13px;
+    color: var(--midgray);
+    font-weight: bold;
+  }
+}
+
+app-home-page {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
 }
