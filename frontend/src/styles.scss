@@ -3,10 +3,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap');
 
 :root {
-  --oat: #f7f3ec;
+  --parchment: #F1E4C8;
   --forest: #3D4C44;
   --midgray: #6E716D;
-  background-color: var(--oat);
+  background-color: var(--parchment);
 }
 
 body {
@@ -14,7 +14,7 @@ body {
   font-weight: 400;
   line-height: 1.7;
   color: #2f2a26;
-  background-color: var(--oat);
+  background-color: var(--parchment);
 }
 
 hr {
@@ -28,7 +28,7 @@ app-navigation-bar {
   position: sticky;
   top: 0;
   z-index: 10;
-  background-color: var(--oat);
+  background-color: var(--parchment);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 
   nav {
@@ -74,7 +74,7 @@ app-navigation-options {
   menu {
     min-width: 8rem;     /* guarantees a comfortable width */
     white-space: nowrap;
-    background-color: var(--oat);
+    background-color: var(--parchment);
 
     li {
       padding: 0.5rem 1rem;
@@ -90,7 +90,8 @@ app-hero-card {
   width: 98%;
   height: 500px;
   padding: 8px;
-  color: var(--oat);
+  font-family: 'Fraunces', Georgia, serif;
+  color: var(--parchment);
 
   .hero-card-main {
     display: flex;
@@ -106,7 +107,6 @@ app-hero-card {
     display: flex;
     text-align: left;
     flex-direction: column;
-    justify-content: space-evenly;
     background-color: var(--forest);
     width: 50%;
     padding: 10px;
@@ -116,7 +116,7 @@ app-hero-card {
   .hero-text {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-evenly;
     height: 80%
   }
 
@@ -131,7 +131,7 @@ app-hero-card {
 
   button {
     max-width: 200px;
-    background-color: var(--oat);
+    background-color: var(--parchment);
     color: var(--forest);
   }
 
@@ -143,11 +143,7 @@ app-hero-card {
 
   .hero-subsection {
     font-size: 20px;
-    color: var(--oat)
-  }
-
-  h1 {
-    font-family: 'Fraunces', Georgia, serif;
+    color: var(--parchment)
   }
 
   .hero-image-section {
